@@ -11,6 +11,8 @@
 
 <br />
 
+USE : [QRCodeGenerator](https://bhojrajsahu07.github.io/QRCodeGenerator/)
+
 Sample screenshot of the website:
 <img width="1918" height="970" alt="image" src="https://github.com/user-attachments/assets/19808181-5235-4534-8a80-86dbaa0f9184" />
 
